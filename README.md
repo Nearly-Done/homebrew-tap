@@ -1,6 +1,6 @@
 # Nearly Done Homebrew tap
 
-Shape Mason turns vector art and mesh files into CAD files.
+Shape Mason turns vector art and mesh files into CAD files and prepares them for 3D printing.
 
 ```sh
 brew install nearly-done/tap/shapemason
@@ -11,4 +11,4 @@ The formula installs the prebuilt command-line tool from
 Linux (x86_64 and arm64). See [shapemason.com](https://shapemason.com/) for
 the documentation.
 
-Each release regenerates the formula automatically, so please don't edit it by hand.
+Each release regenerates these files, so please don't edit them by hand.
